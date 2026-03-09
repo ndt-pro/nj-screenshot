@@ -9,40 +9,48 @@ Tool hỗ trợ chụp ảnh và lấy thông tin tài khoản Ninja School Onli
 
 ## Cài đặt
 
-1. Thêm vào `composer.json`:
+1. Cài từ composer
+
+```bash
+composer require ndtpro/nj-screenshot
+```
+
+2. Hoặc cài từ git
+
+- Thêm vào `composer.json`:
 
 ```json
 {
 	"repositories": [
 		{
-			"type": "path",
-			"url": ""
+			"type": "vcs",
+			"url": "https://github.com/ndt-pro/nj-screenshot"
 		}
 	],
 	"require": {
-		"ndtpro/nj-screenshot": "@dev"
+		"ndtpro/nj-screenshot": "^1.0"
 	}
 }
 ```
 
-2. Chạy lệnh để cài đặt:
+- Chạy lệnh để cài đặt:
 
 ```bash
 composer update
 ```
 
-3. Publish config ra app Laravel:
+2. Publish config ra app Laravel:
 
 ```bash
 php artisan vendor:publish --tag=nj-screenshot-config
 ```
 
-4. Thêm API Key và Passphrase được cung cấp vào `.env`:
+3. Thêm API Key và Passphrase được cung cấp vào `.env`:
 
 - `NJ_SCREENSHOT_API_KEY` - API Key
 - `NJ_SCREENSHOT_PASSPHRASE` - Passphrase
 
-5. **Quan trọng:** Thêm URL callback vào exception CSRF trong `app/Http/Middleware/VerifyCsrfToken.php`:
+4. **Quan trọng:** Thêm URL callback vào exception CSRF trong `app/Http/Middleware/VerifyCsrfToken.php`:
 
 ```php
 protected $except = [
