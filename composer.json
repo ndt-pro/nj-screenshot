@@ -1,0 +1,34 @@
+{
+    "name": "ndtpro/nj-screenshot",
+    "description": "Ninja Screenshot Tool for Laravel",
+    "type": "library",
+    "keywords": [
+        "laravel",
+        "ninja",
+        "screenshot"
+    ],
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "Toan Nguyen",
+            "email": "ndtpro.it@gmail.com",
+            "homepage": "https://ndtpro.me"
+        }
+    ],
+    "require": {
+        "php": "^7.2.5|^8.0",
+        "laravel/framework": "^7.0|^8.0|^9.0|^10.0|^11.0|^12.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "Ndtpro\\NjScreenshot\\": "src/"
+        }
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "Ndtpro\\NjScreenshot\\NjScreenshotServiceProvider"
+            ]
+        }
+    }
+}
